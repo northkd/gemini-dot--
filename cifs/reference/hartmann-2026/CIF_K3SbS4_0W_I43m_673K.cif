@@ -1,0 +1,80 @@
+
+#======================================================================
+# CRYSTAL DATA
+#----------------------------------------------------------------------
+data_VESTA_phase_1
+
+_chemical_name_common                  'K3SbS4'
+_cell_length_a                         7.842806
+_cell_length_b                         7.842806
+_cell_length_c                         7.842806
+_cell_angle_alpha                      90.000000
+_cell_angle_beta                       90.000000
+_cell_angle_gamma                      90.000000
+_cell_volume                           482.407881
+_space_group_name_H-M_alt              'I -4 3 m'
+_space_group_IT_number                 217
+
+loop_
+_space_group_symop_operation_xyz
+   'x, y, z'
+   '-x, -y, z'
+   '-x, y, -z'
+   'x, -y, -z'
+   'z, x, y'
+   'z, -x, -y'
+   '-z, -x, y'
+   '-z, x, -y'
+   'y, z, x'
+   '-y, z, -x'
+   'y, -z, -x'
+   '-y, -z, x'
+   'y, x, z'
+   '-y, -x, z'
+   'y, -x, -z'
+   '-y, x, -z'
+   'x, z, y'
+   '-x, z, -y'
+   '-x, -z, y'
+   'x, -z, -y'
+   'z, y, x'
+   'z, -y, -x'
+   '-z, y, -x'
+   '-z, -y, x'
+   'x+1/2, y+1/2, z+1/2'
+   '-x+1/2, -y+1/2, z+1/2'
+   '-x+1/2, y+1/2, -z+1/2'
+   'x+1/2, -y+1/2, -z+1/2'
+   'z+1/2, x+1/2, y+1/2'
+   'z+1/2, -x+1/2, -y+1/2'
+   '-z+1/2, -x+1/2, y+1/2'
+   '-z+1/2, x+1/2, -y+1/2'
+   'y+1/2, z+1/2, x+1/2'
+   '-y+1/2, z+1/2, -x+1/2'
+   'y+1/2, -z+1/2, -x+1/2'
+   '-y+1/2, -z+1/2, x+1/2'
+   'y+1/2, x+1/2, z+1/2'
+   '-y+1/2, -x+1/2, z+1/2'
+   'y+1/2, -x+1/2, -z+1/2'
+   '-y+1/2, x+1/2, -z+1/2'
+   'x+1/2, z+1/2, y+1/2'
+   '-x+1/2, z+1/2, -y+1/2'
+   '-x+1/2, -z+1/2, y+1/2'
+   'x+1/2, -z+1/2, -y+1/2'
+   'z+1/2, y+1/2, x+1/2'
+   'z+1/2, -y+1/2, -x+1/2'
+   '-z+1/2, y+1/2, -x+1/2'
+   '-z+1/2, -y+1/2, x+1/2'
+
+loop_
+   _atom_site_label
+   _atom_site_occupancy
+   _atom_site_fract_x
+   _atom_site_fract_y
+   _atom_site_fract_z
+   _atom_site_adp_type
+   _atom_site_B_iso_or_equiv
+   _atom_site_type_symbol
+   S          1.0     0.172460     0.172460     0.172460    Biso  4.750000 S
+   K          1.0     0.000000     0.500000     0.500000    Biso 12.000000 K
+   Sb         1.0     0.000000     0.000000     0.000000    Biso  3.830000 Sb

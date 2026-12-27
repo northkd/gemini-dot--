@@ -1,0 +1,17 @@
+# Hartmann et al. 2026: K3SbS4 undoped experimental reference models
+
+**Reference only; not paired to a conductivity specimen.** These five files are unchanged author-deposited CIFs from [University of Münster Datastore, version 1](https://doi.org/10.17879/c4qhp-8qt58), associated with [Hartmann et al., ACS Applied Energy Materials 9 (16), 10824–10835 (2026)](https://doi.org/10.1021/acsaem.6c01758).
+
+Attribution: Matthias Hartmann, Phuong Nam Le Pham, Jacob C. Hickey, Alexandra Morscher, Marvin Alexander Kraft, Max Wacha, Eamonn T. Connolly, Lucy K. Saunders, Jürgen Janek, Wolfgang G. Zeier, Xabier Martinez de Irujo Labalde. Dataset license: [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), verified from [repository metadata](https://datastore.uni-muenster.de/api/records/c4qhp-8qt58) and DataCite DOI metadata. Raw files unchanged (original line endings preserved). Original archive: [DataServer.zip](https://datastore.uni-muenster.de/records/c4qhp-8qt58/files/DataServer.zip?download=1), 13,496,155 bytes; MD5 `2c587c7e6268defbcda3700b651c6125` matches repository; SHA-256 `cd1750c5347c8440f6a41a1eec931eb20097793a856c207c90c8181cfc482721`; all ZIP CRCs validated.
+
+| Raw filename (archive subfolder cif_files/) | Temperature indicated by filename | Space group | Cell composition K:Sb:S | SHA-256 |
+|---|---:|---|---|---|
+| [CIF_K3SbS4_0W_Cmc21_293K.cif](CIF_K3SbS4_0W_Cmc21_293K.cif) | 293 K | Cmc21 (36) | 12:4:16 | `0a3497e605fad3e495c945167ea168ec265b18869a01d891609bfe31217a1be3` |
+| [CIF_K3SbS4_0W_I43m_673K.cif](CIF_K3SbS4_0W_I43m_673K.cif) | 673 K | I-43m (217) | 6:2:8 | `a0b5c73e7838d03f7ee78ec622312a171c3d4b1a85208a0d153043b6f90c9ddb` |
+| [CIF_K3SbS4_0W_Pnma_733K.cif](CIF_K3SbS4_0W_Pnma_733K.cif) | 733 K | Pnma (62) | 12:4:16 | `9511897473ecaae4c4cb3b12305d11e8f2deb0bf8133d4925873d56fe3940fa6` |
+| [CIF_K3SbS4_0W_R3c_293K.cif](CIF_K3SbS4_0W_R3c_293K.cif) | 293 K | R3c (161) | 18:6:24 | `c8d9940bcaecce30bb1de13073b879b04bbd8e070fef70ecaf963a70ebdb75cd` |
+| [CIF_K3SbS4_0W_R3c_546K.cif](CIF_K3SbS4_0W_R3c_546K.cif) | 546 K | R3c (161) | 18:6:24 | `82b0e7771d6335b6467a92a91376e1bfd38bb780ec5d9e61d5d2a1562fe72af6` |
+
+Independent composition QC: exact fractional evaluation of each CIF's listed symmetry operations (respectively 8,48,8,18,18 in archive order), periodic deduplication within each site, occupancy-weighted atom counts. All five normalize to K3SbS4. This is not an independent refinement. Temperature is from file name, not a scalar CIF measurement-temperature field. Neither exact conductivity specimen nor a doped specimen is tied to these files. All are 0W and must not be assigned to the 8W conductivity headline. Two 293 K polymorphs can be used as structure-only comparative inputs, not separate labelled training measurements.
+
+The source archive also contains raw 8W 298 K EIS spectra for air-quenched P1/P2/P3 and slow-cooled samples (158 readings per file, approximately 0.1 Hz–7 MHz). The numerical phase agrees with atan2(column3,column2), although README calls column3 −Im(Z); preserve the raw sign until clarified. No pellet geometry/fitted component or replicate-to-headline mapping was available. The article's headline 6.4e−4 S/cm at 298 K and Ea 0.29 eV remains held outside the canonical per-specimen data pending source table confirmation. See the original archive for spectra. No independently paired original CIFs from these models.
