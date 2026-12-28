@@ -1,0 +1,60 @@
+data_Zhu2016_Na4OI2_300K_Table1
+# Independent numerical reconstruction from Zhu et al. 2016 Table 1.
+# DOI 10.1021/acs.inorgchem.6b00444; NOT an author-distributed CIF.
+# Coordinates, cell and occupancies transcribed as factual refinement parameters.
+# No displacement parameters supplied here; original Table 1 remains authoritative.
+_cell_length_a 4.6902(3)
+_cell_length_b 4.6902(3)
+_cell_length_c 16.0086(10)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 2
+_cell_measurement_temperature 300
+_space_group_IT_number 139
+_space_group_name_H-M_alt 'I 4/m m m'
+loop_
+_space_group_symop_operation_xyz
+'x,y,z'
+'x+1/2,y+1/2,z+1/2'
+'x,y,-z'
+'x+1/2,y+1/2,-z+1/2'
+'x,-y,z'
+'x+1/2,-y+1/2,z+1/2'
+'x,-y,-z'
+'x+1/2,-y+1/2,-z+1/2'
+'-x,y,z'
+'-x+1/2,y+1/2,z+1/2'
+'-x,y,-z'
+'-x+1/2,y+1/2,-z+1/2'
+'-x,-y,z'
+'-x+1/2,-y+1/2,z+1/2'
+'-x,-y,-z'
+'-x+1/2,-y+1/2,-z+1/2'
+'y,x,z'
+'y+1/2,x+1/2,z+1/2'
+'y,x,-z'
+'y+1/2,x+1/2,-z+1/2'
+'y,-x,z'
+'y+1/2,-x+1/2,z+1/2'
+'y,-x,-z'
+'y+1/2,-x+1/2,-z+1/2'
+'-y,x,z'
+'-y+1/2,x+1/2,z+1/2'
+'-y,x,-z'
+'-y+1/2,x+1/2,-z+1/2'
+'-y,-x,z'
+'-y+1/2,-x+1/2,z+1/2'
+'-y,-x,-z'
+'-y+1/2,-x+1/2,-z+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Na1 Na 0 0.5 0 0.965(3)
+Na2 Na 0 0 0.1425(1) 1.0
+O1 O 0 0 0 0.983(2)
+I1 I 0 0 0.3468(2) 1.0

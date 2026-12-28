@@ -1,0 +1,79 @@
+[
+  {
+    "file": "COD_4002866_Na9AlMo6O24_293K.cif",
+    "sha256": "42f8113ca5f1ecfbf6ee62072b7f040083c63582addd3f91527580eb949c63a5",
+    "size": 214784,
+    "volume_A3": 2391.1578694514164,
+    "symops": 8,
+    "asym_rows": 21,
+    "expanded_positions": 160,
+    "cell_composition": {
+      "Al": 4.0,
+      "Na": 36.0,
+      "Mo": 24.0,
+      "O": 96.0
+    },
+    "shortest_distinct_A": 1.6958593096334817,
+    "shortest_pair": [
+      "O3",
+      "Mo1"
+    ]
+  },
+  {
+    "file": "COD_4350837_Na3OBr_300K.cif",
+    "sha256": "8fefa461b194c7187d5ce2a35e5efa5ea3dc01d247ad221a4dd1c03b2d7d821b",
+    "size": 2812,
+    "volume_A3": 95.28118344202397,
+    "symops": 48,
+    "asym_rows": 3,
+    "expanded_positions": 5,
+    "cell_composition": {
+      "Na": 2.967,
+      "O": 0.995,
+      "Br": 1.0
+    },
+    "shortest_distinct_A": 2.2837,
+    "shortest_pair": [
+      "O",
+      "Na"
+    ]
+  },
+  {
+    "file": "COD_7222865_Na3SbSe4.cif",
+    "sha256": "9bc83c397c454ba0429bab2253341b18ef484a8322ef3b2100db5a599c46fbcc",
+    "size": 2714,
+    "volume_A3": 422.04377250100003,
+    "symops": 48,
+    "asym_rows": 3,
+    "expanded_positions": 16,
+    "cell_composition": {
+      "Sb": 2.0,
+      "Se": 8.0,
+      "Na": 6.0
+    },
+    "shortest_distinct_A": 2.4710999130606033,
+    "shortest_pair": [
+      "Se1",
+      "Sb1"
+    ]
+  },
+  {
+    "file": "Zhu2016_Na4OI2_300K_Table1_reconstructed.cif",
+    "sha256": "4b452469869b64bd3c0e2cf891f3cf9fee48af847a86619405d2d67c46444068",
+    "size": 1348,
+    "volume_A3": 352.156799233944,
+    "symops": 32,
+    "asym_rows": 4,
+    "expanded_positions": 14,
+    "cell_composition": {
+      "Na": 7.859999999999999,
+      "O": 1.966,
+      "I": 4.0
+    },
+    "shortest_distinct_A": 2.2812254999999997,
+    "shortest_pair": [
+      "O1",
+      "Na2"
+    ]
+  }
+]
