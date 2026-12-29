@@ -1,0 +1,55 @@
+data_Kamm2024_Na4SiTe4
+# Independent reconstruction of factual refined coordinates; not author original CIF.
+# Dalton Trans. DOI 10.1039/D4DT01717J, author dissertation Tables C.1/C.2; main Table 5.1 prints 296 K; use C.1 293 K; occupancy 1 implied by formula and site multiplicity, not independently reported.
+# https://epub.uni-regensburg.de/59805/1/Dissertation.pdf
+_chemical_formula_sum 'Na4 Si Te4'
+_cell_length_a 13.0312(5)
+_cell_length_b 13.0312(5)
+_cell_length_c 13.0312(5)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_symmetry_space_group_name_H-M 'Pa -3'
+_symmetry_Int_Tables_number 205
+_cell_formula_units_Z 8
+_diffrn_ambient_temperature 293
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-x+1/2,-y,z+1/2'
+3 'x+1/2,-y+1/2,-z'
+4 '-x,y+1/2,-z+1/2'
+5 'z,x,y'
+6 'z+1/2,-x+1/2,-y'
+7 '-z,x+1/2,-y+1/2'
+8 '-z+1/2,-x,y+1/2'
+9 'y,z,x'
+10 '-y,z+1/2,-x+1/2'
+11 '-y+1/2,-z,x+1/2'
+12 'y+1/2,-z+1/2,-x'
+13 '-x,-y,-z'
+14 'x+1/2,y,-z+1/2'
+15 '-x+1/2,y+1/2,z'
+16 'x,-y+1/2,z+1/2'
+17 '-z,-x,-y'
+18 '-z+1/2,x+1/2,y'
+19 'z,-x+1/2,y+1/2'
+20 'z+1/2,x,-y+1/2'
+21 '-y,-z,-x'
+22 'y,-z+1/2,x+1/2'
+23 'y+1/2,z,-x+1/2'
+24 '-y+1/2,z+1/2,x'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Na1 Na 0.7370(7) 0.2987(4) 0.4850(8) 1
+Na2 Na 0 0 0 1
+Na3 Na 0.5 0.5 0.5 1
+Si Si 0.6372(4) 0.6372(4) 0.6372(4) 1
+Te1 Te 0.7490(1) 0.54036(5) 0.51226(7) 1
+Te2 Te 0.7456(1) 0.7456(1) 0.7456(1) 1

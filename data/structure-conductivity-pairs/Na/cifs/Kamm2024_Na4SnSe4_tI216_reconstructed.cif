@@ -1,0 +1,67 @@
+data_Kamm2024_Na4SnSe4_tI216_reconstruction
+# Independent factual coordinate reconstruction; not the original CCDC file.
+# Kamm et al. DOI 10.1021/acs.chemmater.4c00670; Table 2, SI Table S7, CCDC 2332097.
+# Full original: https://ndownloader.figshare.com/files/46382736
+_chemical_formula_sum 'Na4 Sn Se4'
+_cell_length_a 14.4053(4)
+_cell_length_b 14.4053(4)
+_cell_length_c 28.5751(8)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_symmetry_space_group_name_H-M 'I 41/a c d'
+_symmetry_Int_Tables_number 142
+_diffrn_ambient_temperature 296
+_cell_formula_units_Z 24
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-x,-y,z'
+3 '-y,x+1/2,z+1/4'
+4 'y,-x+1/2,z+1/4'
+5 '-x,y+1/2,-z+3/4'
+6 'x,-y+1/2,-z+3/4'
+7 'y,x,-z+1/2'
+8 '-y,-x,-z+1/2'
+9 '-x,-y+1/2,-z+1/4'
+10 'x,y+1/2,-z+1/4'
+11 'y,-x,-z'
+12 '-y,x,-z'
+13 'x,-y,z+1/2'
+14 '-x,y,z+1/2'
+15 '-y,-x+1/2,z+3/4'
+16 'y,x+1/2,z+3/4'
+17 'x+1/2,y+1/2,z+1/2'
+18 '-x+1/2,-y+1/2,z+1/2'
+19 '-y+1/2,x,z+3/4'
+20 'y+1/2,-x,z+3/4'
+21 '-x+1/2,y,-z+1/4'
+22 'x+1/2,-y,-z+1/4'
+23 'y+1/2,x+1/2,-z'
+24 '-y+1/2,-x+1/2,-z'
+25 '-x+1/2,-y,-z+3/4'
+26 'x+1/2,y,-z+3/4'
+27 'y+1/2,-x+1/2,-z+1/2'
+28 '-y+1/2,x+1/2,-z+1/2'
+29 'x+1/2,-y+1/2,z'
+30 '-x+1/2,y+1/2,z'
+31 '-y+1/2,-x,z+1/4'
+32 'y+1/2,x,z+1/4'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sn1 Sn 0.5 0.5 0.5 1
+Sn2 Sn 0.25 0.704629(10) 0.625 1
+Se1 Se 0.807476(11) 0.655221(11) 0.428472(5) 1
+Se2 Se 0.588332(12) 0.612297(13) 0.550315(6) 1
+Se3 Se 0.354016(12) 0.604724(12) 0.675403(6) 1
+Na1 Na 0.95266(8) 0.75 0.375 1
+Na2 Na 0.75 0.5 0.375 1
+Na3 Na 0.72478(6) 0.77522(6) 0.5 1
+Na4 Na 0.5 0.5 0.62623(5) 1
+Na5 Na 0.75220(6) 0.52568(7) 0.50402(3) 1

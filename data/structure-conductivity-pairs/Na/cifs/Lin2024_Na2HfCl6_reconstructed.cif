@@ -1,0 +1,35 @@
+data_Lin2024_Na2HfCl6
+_audit_creation_method 'Reconstructed from reported experimental Rietveld coordinates; not author CIF'
+_chemical_formula_sum 'Na2 Hf Cl6'
+_cell_formula_units_Z 2
+_cell_length_a 6.6489
+_cell_length_b 7.0543
+_cell_length_c 9.7859
+_cell_angle_alpha 90
+_cell_angle_beta 92.342
+_cell_angle_gamma 90
+_space_group_name_H-M_alt 'P 1 21/n 1'
+_space_group_IT_number 14
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-x+1/2,y+1/2,-z+1/2'
+3 '-x,-y,-z'
+4 'x+1/2,-y+1/2,z+1/2'
+_publ_section_title 'A family of dual-anion-based sodium superionic conductors for all-solid-state sodium-ion batteries'
+_journal_paper_doi 10.1038/s41563-024-02011-x
+# Tables S1/S2; structure measurement temperature unreported. All printed occupancies 1. U column not mapped into CIF ADP because SI does not define convention.
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_symmetry_multiplicity
+Hf1 Hf 0.50000 0.50000 0.50000 1 2
+Na2 Na 0.54340 0.08340 0.22480 1 4
+Cl3 Cl 0.31470 0.16300 0.94040 1 4
+Cl4 Cl 0.12830 0.95600 0.22670 1 4
+Cl5 Cl 0.66790 0.78430 0.42810 1 4

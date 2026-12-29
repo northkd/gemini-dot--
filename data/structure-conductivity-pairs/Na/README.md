@@ -1,37 +1,53 @@
 # Na-ion structure–conductivity pairs / 钠离子结构—电导率配对
 
-2026-12-28 首批：4 种材料、4 条实测电导率与 CIF 的可追溯配对。**三份未改动的 COD 原始实验 CIF，一份独立按同文献精修坐标重建的 CIF。** 配对表示材料和物相有独立文献依据，不表示已经证明结构与电导率来自同一物理试样。本目录不包含母体替换、计算结构或强行修改占据率的代理。
+2026-12-29 更新：**20 个相/来源级配对条目，18 个不同名义化学式**（Na3SbS4 三个不同文献的配对，保留精修 Na2.8 与名义 Na3SbS4 的差异）。本次新增16条，其中1份原始 COD 和15份实验精修结构重建，加上首批4条，共4份未改动原始 COD / 16份实验精修参数重建。**严格同一物理电导率试样的原始实验 CIF：0。** 这并不表示没有可用的相匹配结构。本目录不把母体替换、计算结构、掺杂代理或不明杂相试样伪装成实测结构。
 
-- `pairs.csv` 是数据入口；每行给出相对 CIF 路径、SHA-256、晶体结构与测量各自的温度、结构来源和测量 DOI、位置、分量、匹配分级和局限。
-- `cifs/` 存结构；`structure_qc.json` 存本次独立展开、晶胞组成、周期距离和哈希校验。不把格式 QC 等同于同试样认证。
-- `catalogue_status=canonical_alias` 是已发布数据的索引，不能在总表再计一次。 `paired_index_only` 是本次在独立配对目录核验的新测量索引，尚未纳入 canonical 日更数据；下次并表时按 DOI、试样、温度、分量和来源位置查重，不直接把本目录加进总行数。
-- `same_article_phase_not_same_specimen`：同一原文明确给出相结构和电导率，但实际测量物理试样不同或无法证实同一。 `same_article_phase_reference_different_temperature`：同文献相结构，结构和测量温度不同并明确保留。 `cross_article_same_phase_reference`：跨论文、组成及物相吻合，保留参考结构标签。
-- 严格同一电导率实验试样的原始实验 CIF：本批 0。不要把本目录不加筛选地当成纯相本征电导率训练集。
+- [pairs.csv](pairs.csv)：20条配对、CIF路径与SHA256、两种温度口径、测量分量和条件、DOI、原文定位、匹配等级及局限。公式字段为原文**名义样品标签**，对照 CIF 内精修实际组成；不可用名义式替换精修占据。
+- [structure_qc.json](structure_qc.json)：原始4份及新16份结构的读取、显式对称展开、晶胞元素统计、最近不同位置周期距离、哈希；新16份重跑 Gemmi 0.7.5，混合位点保留重叠元素并检查总占据，不把格式通过当同一试样认证。
+- 20条全部为 `canonical_alias`，对应[正式数据](../../verified/README.md)的唯一测点，不额外计测量数量；单个锚点不证明整条变温序列相不变。
+- `same_article_phase_not_same_specimen`：同文献的相/来源配对，不能证明同一物理件；`same_article_phase_reference_different_temperature`：同文献同相参考但温度不同；`cross_article_same_phase_reference`：跨文献同相参考。具体杂相、温度和样品差异见 CSV 最后一列。
+- 对实验 CIF 重建，仅使用已报告的晶格、坐标、占据和空间群等事实；不复制受限反射数据、论文图表或猜测缺失参数，保留来源和变化说明。COD 原始字节不动，含公有领域声明。
 
-| 材料 | 电导率 (S/cm) | 测量温度 | CIF 来源 | 匹配限制 |
-|---|---:|---|---|---|
-| Na3OBr | ≈1.4e-8 | ≈303.5 K | COD 4350837，300 K | 同文献；NaBr 杂相；熔融电池 vs. 粉末衍射 |
-| Na4OI2 | ≈1.6e-8 | ≈303.5 K | Zhu 2016 Table 1，300 K 重建 | 同文献；可能微量 Na-O-I 多晶型；非作者原始 CIF |
-| Na3SbSe4 | 8.5e-4 | RT（未给精确数值） | COD 7222865，1989 实验结构 | 2018 实验明确验证相同空间群、相同晶格常数；微量未知杂相 |
-| Na9Al(MoO4)6 | 1.52e-3 | 573 K | COD 4002866，293 K | 同文献，温度不同；既有测量索引 |
+| 配对 ID | 名义化学式 | 电导率温度 K / 原文口径 | 电导率 S/cm | 分量 | 结构 | 类型 |
+|---|---|---|---:|---|---|---|
+| NA-PAIR-0001 | Na3OBr | 303.5 | 1.4e-8 | unspecified | [CIF](cifs/COD_4350837_Na3OBr_300K.cif) | 原始COD |
+| NA-PAIR-0002 | Na4OI2 | 303.5 | 1.6e-8 | unspecified | [CIF](cifs/Zhu2016_Na4OI2_300K_Table1_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0003 | Na3SbSe4 | room temperature (numeric T of exact scalar not reported) | 8.5e-4 | total | [CIF](cifs/COD_7222865_Na3SbSe4.cif) | 原始COD |
+| NA-PAIR-0004 | Na9Al(MoO4)6 | 573 | 1.52e-3 | dc_plateau | [CIF](cifs/COD_4002866_Na9AlMo6O24_293K.cif) | 原始COD |
+| NA-PAIR-0005 | Na3SbS4 | 298.15 | 3e-3 | total | [CIF](cifs/Zhang2016_Na2p8SbS4_RT_Table1_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0006 | Na2.88Sb0.88W0.12S3.7O0.3 | 293.15 | 0.0019 | total | [CIF](cifs/Takayanagi2022_Na2p88Sb0p88W0p12S3p7O0p3_Table1_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0007 | Na4P2S6 | room temperature (numeric not supplied for these scalar summaries) | 7e-7 | bulk (author attributed) | [CIF](cifs/Scholz2021_alpha_Na4P2S6_20C_powder_TableB1B2.cif) | 精修参数重建 |
+| NA-PAIR-0008 | Na2HfCl6 | 298.15 | 2e-05 | unspecified | [CIF](cifs/Lin2024_Na2HfCl6_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0009 | NaTaCl6 | 298.15 | 2.6e-05 | unspecified | [CIF](cifs/Lin2024_NaTaCl6_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0010 | Na3SbS4 | 296.15 | 0.00026 | total | [CIF](cifs/COD_4518779_Gamo2021_Na3SbS4_raw.cif) | 原始COD |
+| NA-PAIR-0011 | Na2.88Sb0.88W0.12S4 | 298.15 | 3.2e-2 | total | [CIF](cifs/Hayashi2019_Na2p922Sb0p922W0p078S4_TableS1_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0012 | Na3SbS4 | 298.15 | 2.1e-3 | total | [CIF](cifs/Hayashi2019_Na3SbS4_TableS2_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0013 | Na4SnSe4 | 323.15 | 2.5e-8 | unspecified | [CIF](cifs/Kamm2024_Na4SnSe4_tI216_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0014 | Na4SiTe4 | 323.15 | 2.3e-7 | total | [CIF](cifs/Kamm2024_Na4SiTe4_TableC1C2_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0015 | Na10Si2Te9 | 323.15 | 3.9e-7 | total | [CIF](cifs/Kamm2024_Na10Si2Te9_TableC6C7_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0016 | Na11Sn2PSe12 | 298 | 2.15e-3 | total | [CIF](cifs/Yu2019_Na11Sn2PSe12_TableS1S2_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0017 | Na3HfMgP3O12 | 294 | 2.40213e-06 | total | [CIF](cifs/Wang2023_HFMG_Table7_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0018 | Na3Zr1.5Mg0.5SiP2O12 | 298.35 | 5.03887e-05 | total | [CIF](cifs/Wang2023_ZR1P5MG0P5_Table5_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0019 | Na3ScInP3O12 | 294.83 | 4.60586e-05 | total | [CIF](cifs/Wang2023_SCIN_Table8_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0020 | Na3ScYP3O12 | 294.04 | 3.45766e-06 | total | [CIF](cifs/Wang2023_SCY_Table9_reconstructed.cif) | 精修参数重建 |
 
-## 原始出处与再分发
+## 本次新增配对的证据与边界
 
-- Zhu et al., Inorg. Chem. 2016, [DOI](https://doi.org/10.1021/acs.inorgchem.6b00444), [作者机构公开 PDF](https://uhp.iphy.ac.cn/article_list/2016_articles/ZhuJL_IC.pdf); Table 1 / Fig. 1–2 / Experimental Methods. PDF SHA-256 `52392553e81a599e975b23ef287117200bde5da33cb34f07e6b768a2bcb5c7d9`. 原文指出无相变至500 K，EIS 用 Au 夹持熔融样品，衍射用密封粉末；不假设二者同一件试样。Na4OI2 文件是按数值化精修参数自主重建，未复制原文图表或原文文件，未补原文以外的热参数。
-- Xiong et al., Scientific Reports 8, 9146 (2018), [DOI](https://doi.org/10.1038/s41598-018-27301-8), Table 1 and ionic conductivity Results: S0 a=7.501(2) Å, I-43m and small unidentified secondary phase, total resistance-based value at room temperature. COD 7222865 (Eisenmann & Zagler 1989) likewise a=7.501 Å; its structural origin remains distinct.
-- Savina et al., Chem. Mater. 29 (2017), [DOI](https://doi.org/10.1021/acs.chemmater.7b03989); existing verified measurement [CSV](../../verified/conductivity-2026-12-25.csv). 293 K COD source; 573 K DC plateau from impedance; no structural equivalence at 803 K assumed.
-- [COD 4350837](https://www.crystallography.net/cod/4350837.cif), [COD 7222865](https://www.crystallography.net/cod/7222865.cif), [COD 4002866](https://www.crystallography.net/cod/4002866.cif): unchanged raw CIF bytes; each original CIF explicitly states contributor placement in the public domain. Retain bibliographic and provenance headers.
+- Zhang 2016 Table1 [DOI](https://doi.org/10.1002/advs.201600089)：名义 Na3SbS4、精修 Na2.8SbS4，粉末衍射与冷压 EIS 片不证实同件；CC BY 4.0。
+- Takayanagi 2022 [DOI](https://doi.org/10.2109/jcersj2.22017)：Table1 x=0.3 的 Sb/W、S/O混合占据为作者约束模型，8c 对称要求 x=y=z，按原表精度一致处理，CC BY 4.0。
+- Scholz 2021 [DOI](https://doi.org/10.1039/D0TA11008F)：作者学位论文 Appendix B.2.2 Tables B1/B2（20°C），alpha 粉末模型；两片固相合成样品均值，不是某一压片。
+- Lin 2024 [DOI](https://doi.org/10.1038/s41563-024-02011-x)：Na2HfCl6、NaTaCl6 两个原文晶相，SI Tables1–4+实际25°C标记，分量按 unspecified。非氧卤化物无定形结构。
+- [Gamo 2021 COD4518779](https://www.crystallography.net/cod/4518779.html) 原始COD与作者SI 中未掺杂晶相坐标、占据及晶胞一致；不发布虚元素 M 的掺杂样品代理。
+- Hayashi 2019 [DOI](https://doi.org/10.1038/s41467-019-13178-2)：本批取得真实 SI Tables1–2，确认 Na2.922Sb0.922W0.078S4 是名义 Na2.88Sb0.88W0.12S4 的原文精修模型；作者解释实验衍射估计与 RBS 不同，不把重建占据改成名义式。12h 制备与电导率匹配，未认证同件。未掺杂原文精修另配。
+- Kamm 2024 [DOI](https://doi.org/10.1021/acs.chemmater.4c00670)：Na4SnSe4 原 CCDC 2332097 [SI源](https://ndownloader.figshare.com/files/46382736)，原始文件含 CC BY-NC 4.0，保留源链接而非再托管，独立重建坐标和晶胞并验证216个位置。50°C EIS 与 296K 结构不同温度。Na4SiTe4、Na10Si2Te9 来自[作者论文](https://epub.uni-regensburg.de/59805/1/Dissertation.pdf) Appendix C1/C2、C6/C7 293K，DOI [10.1039/D4DT01717J](https://doi.org/10.1039/D4DT01717J)，保留占据的原文约束与 Pna21 反演孪晶不确定性。
+- Yu 2019 [DOI](https://doi.org/10.1016/j.ensm.2018.11.027)、[实际 SI](https://ars.els-cdn.com/content/image/1-s2.0-S2405829718311462-mmc1.docx) Tables S1/S2。SI a=14.252、c=28.41 Å 与 V=5770 Å³ 一致，正文 a=13.252 矛盾；使用 SI 并记录差异，I41/acd 原点选择2。名义化学式、精修组成及ICP不同；同纸同相的单晶与电测片，不是同物理件。
+- Wang 2023 [DOI](https://doi.org/10.1038/s41467-023-40669-0)、[官方 SI](https://pmc-oa-opendata.s3.amazonaws.com/PMC10457403.1/41467_2023_40669_MOESM1_ESM.pdf)、[源数据](https://pmc-oa-opendata.s3.amazonaws.com/PMC10457403.1/41467_2023_40669_MOESM3_ESM.xlsx)，CC BY 4.0。Tables5/7/8/9未列杂相，R-3c 36操作、Z6；从每式占据数转为晶位占据（乘 Z/多重度），原文约束 Si/P 非独立实测，保留原数值不作额外电荷调整。确切衍射T未标，未证明同件。杂相 HfZr/HfSc/HfCa/HfMgSiP2/Sc 掺杂样品均暂不列入配对。
 
-## 数值与结构检查
+## 暂缓关联
+- Fu 2024 Na–La–Zr–Cl：原始补表已取得，但按其打印占据直接展开计量与电荷不一致，需实际精修模型。数据可独立使用；不生成修改占据的“匹配”CIF。
+- Na3PS4 COD7229733 600K 立方不能冒充室温玻璃陶瓷；COD7229732 300K 四方不能冒充特殊缺陷 III 相。
+- Sebti 2022 多相 Na–Y–Zr–Cl 不把试样宏观电导率赋给一个纯相 CIF。
+- Na1.5La1.5TeO6 晶格参数不匹配原文；Na5SmSi4O12 SI 占据不吻合，待原作者模型。HT-Na8SnP4 CSD2311919 原始参考含 3.31 wt% Na10Sn2P6 的电测试样，单相本征配对未成立。
+- 首批四条来源、估读校准和边界保留于 [2026-12-28 初始发布版本](https://github.com/northkd/gemini-dot--/blob/a2919a7a78768a11cb1bb250ce72fa8d431d6868/data/structure-conductivity-pairs/Na/README.md)。
 
-Zhu 2016 p.5995 Fig.2c。200 dpi 原 PDF 页面像素校准：x=799→1330 对应 1.8→3.4 K^-1×1000；y=200→592 对应 log10(σ)=-3→-8。最右端红、蓝中心分别 (1295.5,581)、(1295.5,576)，约 303.39 K, 1.38e-8 / 1.60e-8 S/cm。400 dpi 独立裁切位置 x=108→1171、y=21→804，中心红 (1101,781)、蓝 (1101,771)，约303.52 K、1.40e-8 / 1.62e-8。保守估读容差 ±2 K、±0.08 dex（非实验误差）。数值来自测量标记而非拟合线；只发布两位数量精度，不宣称正文中的精确温度或数值。图未再分发。
-
-结构检查：读取 CIF 的运算、坐标和占据，周期展开（分数坐标去重容差 1e-6），检查晶胞体积、元素总数和最近不同位置周期距离（相邻 27 个晶胞）。Na3OBr 展开为 Na2.967 O0.995 Br1；Na4OI2 为 Na7.86 O1.966 I4（Z=2），保留原文精修占据。Na3SbSe4 原始 CIF 单胞 Na6 Sb2 Se8；Na9Al(MoO4)6 单胞 Na36 Al4 Mo24 O96。详细数字见 JSON。
-
-## 有证据不足的关联暂缓
-
-- Na2.88Sb0.88W0.12S4：原文 Fig.2 的 12 h 精修与 Fig.3 的 12 h 电导率高度相关；当前重建 CIF 为 Na2.922Sb0.922W0.078S4（Z=2 后归一），与论文明确描述的固定名义化学计量不符，且晶格参数与正文有末位差异。必须核对 Supplementary Table 1，不用误配结构。
-- Na3SbS4 / Fu 2024 Na–La–Zr–Cl 精修候选：补表未成功完整取得，现有重建坐标/占据与晶胞计量需复核。不得因为文件可打开直接验收。
-- Na3PS4：COD 7229733 是 600 K 高温立方相，不用于 Hayashi 2012 室温玻璃陶瓷电导。COD 7229732 是 300 K 四方参考，不能把 Takeuchi 2018 特殊缺陷四方 III 相高电导直接配到普通四方参考。
-- Sebti 2022 多相 Na–Y–Zr–Cl 试样：原文包含共存相；不可把试样的宏观电导率赋给单相 CIF。
-- Na1.5La1.5TeO6：现有 CIF 晶格参数与原论文精修不吻合，待取得真实精修数值。其余母体重建或掺杂近似文件均不列入本目录。
+重建结构的开放许可来源见各行/文件，其中 CC BY 4.0 的资料：[许可证](https://creativecommons.org/licenses/by/4.0/)。

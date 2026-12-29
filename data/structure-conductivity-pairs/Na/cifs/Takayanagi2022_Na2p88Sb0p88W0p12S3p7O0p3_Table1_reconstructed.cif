@@ -1,0 +1,83 @@
+# Independent reconstruction of the authors' constrained x=0.3 powder model.
+# Takayanagi et al. (2022), DOI: 10.2109/jcersj2.22017, Table 1, p. 501.
+# Not an author-supplied CIF or the physical impedance pellet.
+# Mixed Sb/W and S/O occupations are the model values, not independent
+# occupation measurements. Preserve both mixed sites and the Na vacancy fraction.
+# Table 1 prints z = 0.1861(16) versus x=y = 0.18611(16); the 8c
+# Wyckoff symmetry requires x=y=z, so 0.18611 is used for all axes.
+# Source: https://doi.org/10.2109/jcersj2.22017 (CC BY 4.0).
+# Exact diffraction temperature and displacement parameters not encoded.
+data_Takayanagi2022_x03_Table1
+_chemical_formula_sum 'Na2.88 Sb0.88 W0.12 S3.7 O0.3'
+_cell_formula_units_Z 2
+_cell_length_a 7.19323
+_cell_length_b 7.19323
+_cell_length_c 7.19323
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_name_H-M_alt 'I -4 3 m'
+_space_group_IT_number 217
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 'x,-y,-z'
+3 '-x,y,-z'
+4 '-x,-y,z'
+5 'x,z,y'
+6 'x,-z,-y'
+7 '-x,z,-y'
+8 '-x,-z,y'
+9 'y,x,z'
+10 'y,-x,-z'
+11 '-y,x,-z'
+12 '-y,-x,z'
+13 'y,z,x'
+14 'y,-z,-x'
+15 '-y,z,-x'
+16 '-y,-z,x'
+17 'z,x,y'
+18 'z,-x,-y'
+19 '-z,x,-y'
+20 '-z,-x,y'
+21 'z,y,x'
+22 'z,-y,-x'
+23 '-z,y,-x'
+24 '-z,-y,x'
+25 'x+1/2,y+1/2,z+1/2'
+26 'x+1/2,-y+1/2,-z+1/2'
+27 '-x+1/2,y+1/2,-z+1/2'
+28 '-x+1/2,-y+1/2,z+1/2'
+29 'x+1/2,z+1/2,y+1/2'
+30 'x+1/2,-z+1/2,-y+1/2'
+31 '-x+1/2,z+1/2,-y+1/2'
+32 '-x+1/2,-z+1/2,y+1/2'
+33 'y+1/2,x+1/2,z+1/2'
+34 'y+1/2,-x+1/2,-z+1/2'
+35 '-y+1/2,x+1/2,-z+1/2'
+36 '-y+1/2,-x+1/2,z+1/2'
+37 'y+1/2,z+1/2,x+1/2'
+38 'y+1/2,-z+1/2,-x+1/2'
+39 '-y+1/2,z+1/2,-x+1/2'
+40 '-y+1/2,-z+1/2,x+1/2'
+41 'z+1/2,x+1/2,y+1/2'
+42 'z+1/2,-x+1/2,-y+1/2'
+43 '-z+1/2,x+1/2,-y+1/2'
+44 '-z+1/2,-x+1/2,y+1/2'
+45 'z+1/2,y+1/2,x+1/2'
+46 'z+1/2,-y+1/2,-x+1/2'
+47 '-z+1/2,y+1/2,-x+1/2'
+48 '-z+1/2,-y+1/2,x+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Na1 Na 0 0.5 0.5 0.960
+Sb1 Sb 0 0 0 0.880
+W1 W 0 0 0 0.120
+S1 S 0.18611 0.18611 0.18611 0.925
+O1 O 0.18611 0.18611 0.18611 0.075

@@ -1,0 +1,42 @@
+# Independent reconstruction of the solid-state alpha powder Rietveld model.
+# Scholz et al. 2021, DOI 10.1039/D0TA11008F; author thesis Schneider (2023),
+# appendix B.2.2, Tables B.1/B.2 at 20 C, printed p. 196 (PDF page 210).
+# Not the author CIF; not the impedance pellet or the precipitated beta-like phase.
+# Na3 occupancy is constrained: 2*(1-0.981)=0.038, not an independently refined quantity.
+data_Scholz2021_alpha_Na4P2S6_20C_powder
+_chemical_formula_sum 'Na4 P2 S6'
+_cell_formula_units_Z 2
+_cell_length_a 6.7358
+_cell_length_b 11.1998
+_cell_length_c 7.5309
+_cell_angle_alpha 90
+_cell_angle_beta 107.000
+_cell_angle_gamma 90
+_diffrn_ambient_temperature 293.15
+_space_group_name_H-M_alt 'C 2/m'
+_space_group_IT_number 12
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-x,y,-z'
+3 '-x,-y,-z'
+4 'x,-y,z'
+5 'x+1/2,y+1/2,z'
+6 '-x+1/2,y+1/2,-z'
+7 '-x+1/2,-y+1/2,-z'
+8 'x+1/2,-y+1/2,z'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+Na1 Na 0.5 0.1625 0 1 0.031
+Na2 Na 0.5 0.3177 0.5 0.981 0.031
+Na3 Na 0 0.5 0.5 0.038 0.031
+P1 P 0.5569 0.5 0.1507 1 0.019
+S1 S 0.2916 0.5 0.2423 1 0.019
+S2 S 0.7244 0.3489 0.2325 1 0.022

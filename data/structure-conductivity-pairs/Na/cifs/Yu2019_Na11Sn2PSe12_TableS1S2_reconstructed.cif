@@ -1,0 +1,70 @@
+data_Yu2019_Na11Sn2PSe12_TableS1S2
+_audit_creation_method "Reconstructed from experimental Tables S1/S2 by independent data curation; not original CSD CIF"
+_publ_section_title "Yu et al. Energy Storage Materials 17 (2019) 70-77; DOI 10.1016/j.ensm.2018.11.027"
+_chemical_formula_sum "Na10.99 Sn2 P Se11.756"
+_cell_length_a 14.252(12)
+_cell_length_b 14.252(12)
+_cell_length_c 28.41(3)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_volume 5770.6251
+_cell_formula_units_Z 8
+_diffrn_ambient_temperature 298(2)
+_space_group_name_H-M_alt "I 41/a c d"
+_space_group_name_Hall "-I 4bd 2c"
+_space_group_IT_number 142
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-y+1/4,x+3/4,z+1/4'
+3 '-x+1/2,-y,z+1/2'
+4 'y+1/4,-x+1/4,z+3/4'
+5 'x,-y,-z+1/2'
+6 '-y+1/4,-x+1/4,-z+1/4'
+7 '-x+1/2,y,-z'
+8 'y+1/4,x+3/4,-z+3/4'
+9 '-x,-y,-z'
+10 'y+3/4,-x+1/4,-z+3/4'
+11 'x+1/2,y,-z+1/2'
+12 '-y+3/4,x+3/4,-z+1/4'
+13 '-x,y,z+1/2'
+14 'y+3/4,x+3/4,z+3/4'
+15 'x+1/2,-y,z'
+16 '-y+3/4,-x+1/4,z+1/4'
+17 'x+1/2,y+1/2,z+1/2'
+18 '-y+3/4,x+1/4,z+3/4'
+19 '-x,-y+1/2,z'
+20 'y+3/4,-x+3/4,z+1/4'
+21 'x+1/2,-y+1/2,-z'
+22 '-y+3/4,-x+3/4,-z+3/4'
+23 '-x,y+1/2,-z+1/2'
+24 'y+3/4,x+1/4,-z+1/4'
+25 '-x+1/2,-y+1/2,-z+1/2'
+26 'y+1/4,-x+3/4,-z+1/4'
+27 'x,y+1/2,-z'
+28 '-y+1/4,x+1/4,-z+3/4'
+29 '-x+1/2,y+1/2,z'
+30 'y+1/4,x+1/4,z+1/4'
+31 'x,-y+1/2,z+1/2'
+32 '-y+1/4,-x+3/4,z+3/4'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_symmetry_multiplicity
+Na1 Na 0.25000 0.27410 0.00000 0.950 16
+Na2 Na 0.00000 0.00000 0.00000 0.920 16
+Na3 Na 0.00890 -0.01200 -0.12480 0.820 32
+Na4 Na 0.26040 0.01040 -0.12500 0.900 16
+Na5 Na 0.00000 0.25000 0.00550 0.910 16
+Na6 Na 0.00000 -0.25000 -0.12500 0.350 8
+P P 0.00000 -0.25000 0.12500 1.000 8
+Sn Sn 0.25000 0.02390 0.00000 1.000 16
+Se1 Se 0.14946 -0.07874 -0.05172 1.000 32
+Se2 Se 0.14656 0.12481 0.05100 1.000 32
+Se3 Se 0.08839 -0.15804 0.08022 0.939 32

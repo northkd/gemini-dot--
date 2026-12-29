@@ -1,3 +1,13 @@
+## 最新更新（2026-12-29）
+
+**808 条新增实测来源记录**（Li 44、Na 625、K 139），另撤回历史 2 条非实测估计值，保留[撤回台账](../withdrawn/okada-2023-25C-nonmeasured-summary-withdrawn-2026-12-29.csv)。累计 **2282 条**（Li 328、Na 1229、K 562、unknown 163）；独立核心 Li 51、Na 64、K 17（共 132，新增37）。[发布说明](../../docs/sse-data-release-2026-12-29.md)。
+
+今日批次拆为12个同表头 CSV，为避免重复只合并数据行。[01 (91条)](conductivity-2026-12-29-part01.csv) · [02 (60条)](conductivity-2026-12-29-part02.csv) · [03 (72条)](conductivity-2026-12-29-part03.csv) · [04 (75条)](conductivity-2026-12-29-part04.csv) · [05 (101条)](conductivity-2026-12-29-part05.csv) · [06 (70条)](conductivity-2026-12-29-part06.csv) · [07 (56条)](conductivity-2026-12-29-part07.csv) · [08 (68条)](conductivity-2026-12-29-part08.csv) · [09 (62条)](conductivity-2026-12-29-part09.csv) · [10 (76条)](conductivity-2026-12-29-part10.csv) · [11 (73条)](conductivity-2026-12-29-part11.csv) · [12 (4条)](conductivity-2026-12-29-part12.csv)。
+
+[Na 结构—电导率独立配对目录](../structure-conductivity-pairs/Na/README.md)：20 个来源/相匹配条目（18 个不同名义化学式，4 份原始 COD CIF / 16 份按实测精修参数重建），严格同物理 EIS 试样原始 CIF 0。不是 20 种新增核心材料。所有配对测量均为正式 CSV 中的索引，不另计。
+
+以下为历次发布时的历史快照；12月19日两条摘要的撤回与12月24日 Botta 条件补齐以本次更正为准。
+
 ## 最新更新（2026-12-28）
 
 [新增238条实测来源记录](conductivity-2026-12-28.csv) · [发布说明](../../docs/sse-data-release-2026-12-28.md)

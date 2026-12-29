@@ -8,10 +8,10 @@
     "asym_rows": 21,
     "expanded_positions": 160,
     "cell_composition": {
-      "Al": 4.0,
-      "Na": 36.0,
-      "Mo": 24.0,
-      "O": 96.0
+      "Al": 4,
+      "Na": 36,
+      "Mo": 24,
+      "O": 96
     },
     "shortest_distinct_A": 1.6958593096334817,
     "shortest_pair": [
@@ -30,7 +30,7 @@
     "cell_composition": {
       "Na": 2.967,
       "O": 0.995,
-      "Br": 1.0
+      "Br": 1
     },
     "shortest_distinct_A": 2.2837,
     "shortest_pair": [
@@ -47,9 +47,9 @@
     "asym_rows": 3,
     "expanded_positions": 16,
     "cell_composition": {
-      "Sb": 2.0,
-      "Se": 8.0,
-      "Na": 6.0
+      "Sb": 2,
+      "Se": 8,
+      "Na": 6
     },
     "shortest_distinct_A": 2.4710999130606033,
     "shortest_pair": [
@@ -68,12 +68,409 @@
     "cell_composition": {
       "Na": 7.859999999999999,
       "O": 1.966,
-      "I": 4.0
+      "I": 4
     },
     "shortest_distinct_A": 2.2812254999999997,
     "shortest_pair": [
       "O1",
       "Na2"
     ]
+  },
+  {
+    "file": "COD_4518779_Gamo2021_Na3SbS4_raw.cif",
+    "sha256": "75d439281544aaf38191eccba3ca461bccabe993f682523ea1fa615357082cca",
+    "size": 5032,
+    "volume_A3": 374.259174006464,
+    "symops": 8,
+    "asym_rows": 4,
+    "expanded_positions": 16,
+    "expanded_element_sites": 16,
+    "cell_composition": {
+      "Na": 6,
+      "S": 8,
+      "Sb": 2
+    },
+    "shortest_distinct_A": 2.339623824030805,
+    "shortest_pair": [
+      "S@1",
+      "Sb@1"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Hayashi2019_Na2p922Sb0p922W0p078S4_TableS1_reconstructed.cif",
+    "sha256": "9527f26afa22052b7bfeb366ff29b600ab0d155174c3c79e7f5982363ec9a8f1",
+    "size": 1637,
+    "volume_A3": 372.020739562961,
+    "symops": 48,
+    "asym_rows": 4,
+    "expanded_positions": 16,
+    "expanded_element_sites": 18,
+    "cell_composition": {
+      "Na": 5.844,
+      "Sb": 1.844,
+      "W": 0.156,
+      "S": 8
+    },
+    "shortest_distinct_A": 2.305805991687794,
+    "shortest_pair": [
+      "Sb",
+      "S"
+    ],
+    "mixed_site_count": 2,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Hayashi2019_Na3SbS4_TableS2_reconstructed.cif",
+    "sha256": "ce9f2cd1dcb6511f138cfbca03643bb016a4121595c1f852ecafa5dfb0c0a832",
+    "size": 830,
+    "volume_A3": 372.160089019264,
+    "symops": 8,
+    "asym_rows": 4,
+    "expanded_positions": 16,
+    "expanded_element_sites": 16,
+    "cell_composition": {
+      "Na": 6,
+      "Sb": 2,
+      "S": 8
+    },
+    "shortest_distinct_A": 2.31350207579863,
+    "shortest_pair": [
+      "Sb",
+      "S"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Kamm2024_Na10Si2Te9_TableC6C7_reconstructed.cif",
+    "sha256": "407a8a89d1ad9338d2f11324d08bcf16b5b533d879949d815b967292e5149b56",
+    "size": 1764,
+    "volume_A3": 2532.2128107644,
+    "symops": 4,
+    "asym_rows": 21,
+    "expanded_positions": 84,
+    "expanded_element_sites": 84,
+    "cell_composition": {
+      "Na": 40,
+      "Si": 8,
+      "Te": 36
+    },
+    "shortest_distinct_A": 2.3612362939473237,
+    "shortest_pair": [
+      "Si1",
+      "Te4"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Kamm2024_Na4SiTe4_TableC1C2_reconstructed.cif",
+    "sha256": "61507c533ba18f6db56b7dcd1f7a4c3e5bd371029c9a30cd92a8f45d87cbe352",
+    "size": 1484,
+    "volume_A3": 2212.856394531328,
+    "symops": 24,
+    "asym_rows": 6,
+    "expanded_positions": 72,
+    "expanded_element_sites": 72,
+    "cell_composition": {
+      "Na": 32,
+      "Si": 8,
+      "Te": 32
+    },
+    "shortest_distinct_A": 2.446663932421324,
+    "shortest_pair": [
+      "Si",
+      "Te2"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Kamm2024_Na4SnSe4_tI216_reconstructed.cif",
+    "sha256": "0783f23fac19c63d7316be9cee354d2878d8e9b3cff58a435f1204039918684e",
+    "size": 1734,
+    "volume_A3": 5929.695241938559,
+    "symops": 32,
+    "asym_rows": 10,
+    "expanded_positions": 216,
+    "expanded_element_sites": 216,
+    "cell_composition": {
+      "Sn": 24,
+      "Se": 96,
+      "Na": 96
+    },
+    "shortest_distinct_A": 2.5106038588613226,
+    "shortest_pair": [
+      "Sn1",
+      "Se2"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Lin2024_Na2HfCl6_reconstructed.cif",
+    "sha256": "af81ed961b7bc631157a26b271f84a41e0fd4c48b76c8c695b854f75d7f98743",
+    "size": 1172,
+    "volume_A3": 458.6079570560582,
+    "symops": 4,
+    "asym_rows": 5,
+    "expanded_positions": 18,
+    "expanded_element_sites": 18,
+    "cell_composition": {
+      "Hf": 2,
+      "Na": 4,
+      "Cl": 12
+    },
+    "shortest_distinct_A": 2.3645198725997765,
+    "shortest_pair": [
+      "Hf1",
+      "Cl4"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Lin2024_NaTaCl6_reconstructed.cif",
+    "sha256": "00fd2693687df57a79630b2f7989013d8da4608bda0f9a2f1cb7abf485c6607e",
+    "size": 1270,
+    "volume_A3": 845.0864119191574,
+    "symops": 4,
+    "asym_rows": 8,
+    "expanded_positions": 32,
+    "expanded_element_sites": 32,
+    "cell_composition": {
+      "Ta": 4,
+      "Cl": 24,
+      "Na": 4
+    },
+    "shortest_distinct_A": 2.25977276089836,
+    "shortest_pair": [
+      "Ta1",
+      "Cl4"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Scholz2021_alpha_Na4P2S6_20C_powder_TableB1B2.cif",
+    "sha256": "4560cf9e3f7f580fb55ec5fb9d70d63f90fbd0919e40ecde26e7216768fd5bea",
+    "size": 1252,
+    "volume_A3": 543.3036808526648,
+    "symops": 8,
+    "asym_rows": 6,
+    "expanded_positions": 26,
+    "expanded_element_sites": 26,
+    "cell_composition": {
+      "Na": 8,
+      "P": 4,
+      "S": 12
+    },
+    "shortest_distinct_A": 2.0272789873720827,
+    "shortest_pair": [
+      "P1",
+      "S2"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Takayanagi2022_Na2p88Sb0p88W0p12S3p7O0p3_Table1_reconstructed.cif",
+    "sha256": "318b34e90b047f017845cc8264d7829f97bb34e4ba8e64fbc753241bced28a32",
+    "size": 2130,
+    "volume_A3": 372.19611928035124,
+    "symops": 48,
+    "asym_rows": 5,
+    "expanded_positions": 16,
+    "expanded_element_sites": 26,
+    "cell_composition": {
+      "Na": 5.76,
+      "Sb": 1.76,
+      "W": 0.24,
+      "S": 7.3999999999999995,
+      "O": 0.6
+    },
+    "shortest_distinct_A": 2.3187519028596912,
+    "shortest_pair": [
+      "Sb1",
+      "S1"
+    ],
+    "mixed_site_count": 10,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Wang2023_HFMG_Table7_reconstructed.cif",
+    "sha256": "ff472747882a2908b501e86bc4087b2991ba0cef34a40bcab0f7969d256b8bdb",
+    "size": 2114,
+    "volume_A3": 1520.122821280146,
+    "symops": 36,
+    "asym_rows": 7,
+    "expanded_positions": 126,
+    "expanded_element_sites": 138,
+    "cell_composition": {
+      "O": 72,
+      "P": 18,
+      "Na": 18.3780000006,
+      "Hf": 5.813999999999999,
+      "Mg": 6.186000000000001
+    },
+    "shortest_distinct_A": 1.4683176705698788,
+    "shortest_pair": [
+      "O1",
+      "P1"
+    ],
+    "mixed_site_count": 12,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Wang2023_SCIN_Table8_reconstructed.cif",
+    "sha256": "d6004d21d61f9068d5664a74181edbc6b065f4b5734c65b9d23810be0d52985e",
+    "size": 2114,
+    "volume_A3": 1540.0229916443634,
+    "symops": 36,
+    "asym_rows": 7,
+    "expanded_positions": 126,
+    "expanded_element_sites": 138,
+    "cell_composition": {
+      "O": 72,
+      "P": 18,
+      "Na": 18.2100000006,
+      "Sc": 6.144000000000002,
+      "In": 5.855999999999998
+    },
+    "shortest_distinct_A": 1.4796717581484633,
+    "shortest_pair": [
+      "O1",
+      "P1"
+    ],
+    "mixed_site_count": 12,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Wang2023_SCY_Table9_reconstructed.cif",
+    "sha256": "580268da4a33b2433c1d8ad6107a6f5905000fb8aa8435058c43aa91c4968906",
+    "size": 2106,
+    "volume_A3": 1575.4116450381991,
+    "symops": 36,
+    "asym_rows": 7,
+    "expanded_positions": 126,
+    "expanded_element_sites": 138,
+    "cell_composition": {
+      "O": 72,
+      "P": 18,
+      "Na": 18,
+      "Sc": 6.228000000000001,
+      "Y": 5.771999999999999
+    },
+    "shortest_distinct_A": 1.453675067950523,
+    "shortest_pair": [
+      "O2",
+      "P1"
+    ],
+    "mixed_site_count": 12,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Wang2023_ZR1P5MG0P5_Table5_reconstructed.cif",
+    "sha256": "7dbbb490d10b2e1b52005bf71ac404bf6552376a27d7948b20159758920319e1",
+    "size": 2181,
+    "volume_A3": 1572.3067048942169,
+    "symops": 36,
+    "asym_rows": 8,
+    "expanded_positions": 126,
+    "expanded_element_sites": 156,
+    "cell_composition": {
+      "O": 72,
+      "P": 12.936000000600005,
+      "Na": 17.603999999999996,
+      "Zr": 8.748,
+      "Mg": 3.2519999999999993,
+      "Si": 5.063999999400001
+    },
+    "shortest_distinct_A": 1.4310299990131343,
+    "shortest_pair": [
+      "O1",
+      "P1"
+    ],
+    "mixed_site_count": 30,
+    "maximum_mixed_occupancy": 1,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Yu2019_Na11Sn2PSe12_TableS1S2_reconstructed.cif",
+    "sha256": "34271e6d62ecf1ad8903576bf8253029c2fe5e1b942716477cf9f84b03660e16",
+    "size": 1969,
+    "volume_A3": 5770.62510864,
+    "symops": 32,
+    "asym_rows": 11,
+    "expanded_positions": 224,
+    "expanded_element_sites": 224,
+    "cell_composition": {
+      "Na": 87.91999999999996,
+      "P": 8,
+      "Sn": 16,
+      "Se": 94.04799999999977
+    },
+    "shortest_distinct_A": 2.218813113947392,
+    "shortest_pair": [
+      "P",
+      "Se3"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Zhang2016_Na2p8SbS4_RT_Table1_reconstructed.cif",
+    "sha256": "e157333c12287031f7f0426064524fb6c0781bffad227e9751f875427b0c7a31",
+    "size": 987,
+    "volume_A3": 373.725663598554,
+    "symops": 8,
+    "asym_rows": 4,
+    "expanded_positions": 16,
+    "expanded_element_sites": 16,
+    "cell_composition": {
+      "Sb": 2,
+      "Na": 5.6,
+      "S": 8
+    },
+    "shortest_distinct_A": 2.3622202830322716,
+    "shortest_pair": [
+      "Sb1",
+      "S1"
+    ],
+    "mixed_site_count": 0,
+    "maximum_mixed_occupancy": null,
+    "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
+    "qc_tool": "gemmi 0.7.5"
   }
 ]

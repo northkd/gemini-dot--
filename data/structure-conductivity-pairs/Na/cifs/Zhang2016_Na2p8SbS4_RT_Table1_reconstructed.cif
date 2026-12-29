@@ -1,0 +1,37 @@
+# Independent CIF reconstruction from factual refinement parameters.
+# Source: Zhang et al., Advanced Science (2016), DOI 10.1002/advs.201600089, Table 1.
+# Nominal Na3SbS4; refined Na2.8SbS4. RT, exact XRD temperature not specified.
+# Not the authors' original CIF or the physical impedance pellet.
+data_Zhang2016_Na2p8SbS4
+_chemical_formula_sum 'Na2.8 Sb S4'
+_cell_formula_units_Z 2
+_cell_length_a 7.1597
+_cell_length_b 7.1597
+_cell_length_c 7.2906
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_space_group_name_H-M_alt 'P -4 21 c'
+_space_group_IT_number 114
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 'y,-x,-z'
+3 '-x,-y,z'
+4 '-y,x,-z'
+5 'x+1/2,-y+1/2,-z+1/2'
+6 'y+1/2,x+1/2,z+1/2'
+7 '-x+1/2,y+1/2,-z+1/2'
+8 '-y+1/2,-x+1/2,z+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sb1 Sb 0 0 0.5 1
+Na1 Na 0 0.5 0.4412 1
+Na2 Na 0 0 0 0.8
+S1 S 0.2917 0.3307 0.1884 1
