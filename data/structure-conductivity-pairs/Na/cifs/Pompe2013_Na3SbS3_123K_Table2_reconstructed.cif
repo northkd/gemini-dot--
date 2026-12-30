@@ -1,0 +1,46 @@
+data_Na3SbS3_Pompe2013_123K_reconstructed
+# Structure model reconstructed from Tables 1-2, doi:10.1002/zaac.201200511.
+# Not the deposited CSD-425458 file. Not the EIS physical specimen.
+# Unit occupancies are implied by the full-site stoichiometric model.
+# Isotropic-equivalent U only; original anisotropic Uij and reflections not included.
+_audit_creation_method 'Reconstructed from published single-crystal refinement'
+_chemical_formula_sum 'Na3 Sb S3'
+_cell_length_a 8.6420(1)
+_cell_length_b 8.6420(1)
+_cell_length_c 8.6420(1)
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_volume 645.42(1)
+_cell_formula_units_Z 4
+_diffrn_ambient_temperature 123
+_space_group_name_H-M_alt 'P 21 3'
+_space_group_IT_number 198
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 'x+1/2,-y+1/2,-z'
+3 '-x,y+1/2,-z+1/2'
+4 '-x+1/2,-y,z+1/2'
+5 'y,z,x'
+6 'y+1/2,-z+1/2,-x'
+7 '-y,z+1/2,-x+1/2'
+8 '-y+1/2,-z,x+1/2'
+9 'z,x,y'
+10 'z+1/2,-x+1/2,-y'
+11 '-z,x+1/2,-y+1/2'
+12 '-z+1/2,-x,y+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+Na1 Na 0.82507(8) 0.82507(8) 0.82507(8) 0.0167(3) 1
+Na2 Na 0.56826(8) 0.56826(8) 0.56826(8) 0.0117(3) 1
+Na3 Na 0.05968(8) 0.05968(8) 0.05968(8) 0.0119(3) 1
+Sb Sb 0.28492(1) 0.28492(1) 0.28492(1) 0.00775(6) 1
+S S 0.01647(5) 0.24997(4) 0.35818(5) 0.01027(9) 1

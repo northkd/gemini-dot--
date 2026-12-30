@@ -1,0 +1,43 @@
+data_ALQarni2020_Na2CuP1p5As0p5O7
+_audit_creation_method 'Reconstructed from Tables 2 and 3; not a deposited CIF'
+_publ_section_title 'Synthesis, Electrical Properties and Na+ Migration Pathways of Na2CuP1.5As0.5O7'
+_journal_paper_doi 10.3390/pr8030305
+_chemical_formula_sum 'As0.5 Cu Na2 O7 P1.5'
+_cell_length_a 14.8688(8)
+_cell_length_b 5.7591(3)
+_cell_length_c 13.5957(7)
+_cell_angle_alpha 90
+_cell_angle_beta 147.2406(12)
+_cell_angle_gamma 90
+_cell_volume 629.97(6)
+_cell_formula_units_Z 4
+_diffrn_ambient_temperature 298(2)
+_space_group_name_H-M_alt 'C 1 2/c 1'
+_space_group_IT_number 15
+loop_
+_space_group_symop_id
+_space_group_symop_operation_xyz
+1 'x,y,z'
+2 '-x,y,-z+1/2'
+3 '-x,-y,-z'
+4 'x,-y,z+1/2'
+5 'x+1/2,y+1/2,z'
+6 '-x+1/2,y+1/2,-z+1/2'
+7 '-x+1/2,-y+1/2,-z'
+8 'x+1/2,-y+1/2,z+1/2'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+Cu1 Cu 0.25 0.25 0.5 0.0123(12) 1
+P1 P 0.5112(2) 0.5884(5) 0.6563(3) 0.0065(14) 0.75
+As1 As 0.5112(2) 0.5884(5) 0.6563(3) 0.0065(14) 0.25
+Na1 Na 0.3211(5) 0.8919(9) 0.2991(5) 0.004(2) 1
+O1 O 0.6590(6) 0.4179(9) 0.7999(6) 0.006(2) 1
+O2 O 0.5389(4) 0.7622(10) 0.6011(6) 0.006(2) 1
+O3 O 0.8432(6) 0.0371(12) 0.9916(5) 0.041(5) 1
+O4 O 0.5 0.7267(9) 0.75 0.018(5) 1

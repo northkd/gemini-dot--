@@ -1,0 +1,85 @@
+data_Haffner2018_LT
+# Factual reconstruction of published ambient-temperature SCXRD cell and atomic site table; not an original author CIF.
+# DOI 10.1002/anie.201801405; Hatz thesis pp. 105, 117-127; Table 1 and Table S5
+# Fractional occupancies are retained; close partially occupied Na sites are not resolved into ordered configurations; joint occupation not established.
+_chemical_formula_sum "Na Si2 P3"
+_cell_formula_units_Z 100
+_space_group_IT_number 88
+_space_group_name_H-M_alt "I 41/a:2"
+_cell_length_a 19.5431
+_cell_length_b 19.5431
+_cell_length_c 34.5317
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+loop_
+_space_group_symop_operation_xyz
+'x,y,z'
+'-y+3/4,x+1/4,z+1/4'
+'-x+1/2,-y,z+1/2'
+'y+3/4,-x+3/4,z+3/4'
+'-x,-y,-z'
+'y+1/4,-x+3/4,-z+3/4'
+'x+1/2,y,-z+1/2'
+'-y+1/4,x+1/4,-z+1/4'
+'x+1/2,y+1/2,z+1/2'
+'-y+1/4,x+3/4,z+3/4'
+'-x,-y+1/2,z'
+'y+1/4,-x+1/4,z+1/4'
+'-x+1/2,-y+1/2,-z+1/2'
+'y+3/4,-x+1/4,-z+1/4'
+'x,y+1/2,-z'
+'-y+3/4,x+3/4,-z+3/4'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_symmetry_multiplicity
+_atom_site_Wyckoff_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_U_iso_or_equiv
+_atom_site_occupancy
+P1 P 16 f 0.00325 0.01532 0.37758 0.01224 1.0
+P2 P 16 f 0.00358 0.38033 0.54724 0.00993 1.0
+P3 P 16 f 0.00721 0.03856 0.23647 0.00943 1.0
+P4 P 16 f 0.01871 0.04359 0.08615 0.00902 1.0
+P5 P 16 f 0.03762 0.16844 0.31112 0.01389 1.0
+P6 P 16 f 0.04085 0.17886 0.15817 0.00933 1.0
+P7 P 16 f 0.05092 0.16632 0.01303 0.0094 1.0
+P8 P 16 f 0.13319 0.12702 0.4761 0.0087 1.0
+P9 P 16 f 0.13438 0.11468 0.62674 0.00955 1.0
+P10 P 16 f 0.13934 0.2571 0.54859 0.0093 1.0
+P11 P 16 f 0.14063 0.01387 0.30778 0.00861 1.0
+P12 P 16 f 0.14527 0.01024 0.15893 0.01001 1.0
+P13 P 16 f 0.17502 0.14498 0.23887 0.01132 1.0
+P14 P 16 f 0.17546 0.13397 0.08557 0.00946 1.0
+P15 P 16 f 0.25992 0.52668 0.01774 0.01302 1.0
+P16 P 16 f 0.30116 0.11249 0.16167 0.0119 1.0
+P17 P 16 f 0.33771 0.23282 0.09083 0.01218 1.0
+P18 P 16 f 0.38099 0.01062 0.04924 0.01225 1.0
+P19 P 8 e 0.0 0.25 0.47272 0.01457 1.0
+P20 P 4 b 0.0 0.25 0.625 0.0099 1.0
+Si1 Si 16 f 0.06067 0.05602 0.58814 0.00907 1.0
+Si2 Si 16 f 0.06513 0.1933 0.51356 0.00877 1.0
+Si3 Si 16 f 0.06841 0.31626 0.58676 0.00822 1.0
+Si4 Si 16 f 0.08716 0.09475 0.27131 0.00936 1.0
+Si5 Si 16 f 0.09351 0.09493 0.126 0.00871 1.0
+Si6 Si 16 f 0.12232 0.21737 0.19787 0.00885 1.0
+Si7 Si 16 f 0.12669 0.2196 0.05214 0.00849 1.0
+Si8 Si 16 f 0.19079 0.05443 0.51645 0.0089 1.0
+Si9 Si 16 f 0.19761 0.1868 0.58965 0.00892 1.0
+Si10 Si 16 f 0.22072 0.06613 0.19805 0.01003 1.0
+Si11 Si 16 f 0.2515 0.1883 0.12403 0.00894 1.0
+Si12 Si 16 f 0.28548 0.30974 0.05497 0.00886 1.0
+Si13 Si 8 e 0.0 0.25 0.27198 0.00908 1.0
+Na1 Na 16 f 0.025 0.0138 0.4822 0.102 0.242
+Na2 Na 16 f 0.043 0.1622 0.39636 0.075 0.422
+Na3 Na 16 f 0.0957 0.1333 0.3854 0.089 0.272
+Na4 Na 16 f 0.1384 0.042 0.02678 0.0406 0.254
+Na5 Na 16 f 0.15773 0.25349 0.3084 0.0626 1.0
+Na6 Na 16 f 0.26924 0.01225 0.10398 0.0406 1.0
+Na7 Na 16 f 0.35642 0.14604 0.02307 0.1003 1.0
+Na8 Na 16 f 0.38552 0.50341 0.06227 0.1031 0.758
+Na9 Na 16 f 0.41983 0.05155 0.19151 0.0545 1.0
+Na10 Na 16 f 0.4789 0.1597 0.1019 0.13 0.3

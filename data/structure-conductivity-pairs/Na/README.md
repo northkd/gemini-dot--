@@ -1,10 +1,10 @@
 # Na-ion structure–conductivity pairs / 钠离子结构—电导率配对
 
-2026-12-29 更新：**20 个相/来源级配对条目，18 个不同名义化学式**（Na3SbS4 三个不同文献的配对，保留精修 Na2.8 与名义 Na3SbS4 的差异）。本次新增16条，其中1份原始 COD 和15份实验精修结构重建，加上首批4条，共4份未改动原始 COD / 16份实验精修参数重建。**严格同一物理电导率试样的原始实验 CIF：0。** 这并不表示没有可用的相匹配结构。本目录不把母体替换、计算结构、掺杂代理或不明杂相试样伪装成实测结构。
+2026-12-30 更新：**29 个相/来源级配对条目，26 个不同名义化学式**（同化学式不同物相或文献不合并）。共4份未改动COD原始CIF、2份未改动作者SI原始CIF、23份实验精修参数重建。**严格同一物理电导率试样的原始实验 CIF：0。** 不把母体替换、计算结构、掺杂代理或杂相宏观测量伪装成匹配结构。
 
-- [pairs.csv](pairs.csv)：20条配对、CIF路径与SHA256、两种温度口径、测量分量和条件、DOI、原文定位、匹配等级及局限。公式字段为原文**名义样品标签**，对照 CIF 内精修实际组成；不可用名义式替换精修占据。
-- [structure_qc.json](structure_qc.json)：原始4份及新16份结构的读取、显式对称展开、晶胞元素统计、最近不同位置周期距离、哈希；新16份重跑 Gemmi 0.7.5，混合位点保留重叠元素并检查总占据，不把格式通过当同一试样认证。
-- 20条全部为 `canonical_alias`，对应[正式数据](../../verified/README.md)的唯一测点，不额外计测量数量；单个锚点不证明整条变温序列相不变。
+- [pairs.csv](pairs.csv)：29条配对、CIF路径与SHA256、两种温度口径、测量分量和条件、DOI、原文定位、匹配等级及局限。公式字段为原文**名义样品标签**，对照 CIF 内精修实际组成；不可用名义式替换精修占据。
+- [structure_qc.json](structure_qc.json)：29份结构的读取、显式对称展开、晶胞元素统计、最近不同位置周期距离、哈希；新增9份用 Gemmi 0.7.5 独立核验，混合位点保留重叠元素并检查总占据，不把格式通过当同一试样认证。
+- 29条全部为 `canonical_alias`，对应[正式数据](../../verified/README.md)的唯一测点，不额外计测量数量；单个锚点不证明整条变温序列相不变。
 - `same_article_phase_not_same_specimen`：同文献的相/来源配对，不能证明同一物理件；`same_article_phase_reference_different_temperature`：同文献同相参考但温度不同；`cross_article_same_phase_reference`：跨文献同相参考。具体杂相、温度和样品差异见 CSV 最后一列。
 - 对实验 CIF 重建，仅使用已报告的晶格、坐标、占据和空间群等事实；不复制受限反射数据、论文图表或猜测缺失参数，保留来源和变化说明。COD 原始字节不动，含公有领域声明。
 
@@ -30,8 +30,24 @@
 | NA-PAIR-0018 | Na3Zr1.5Mg0.5SiP2O12 | 298.35 | 5.03887e-05 | total | [CIF](cifs/Wang2023_ZR1P5MG0P5_Table5_reconstructed.cif) | 精修参数重建 |
 | NA-PAIR-0019 | Na3ScInP3O12 | 294.83 | 4.60586e-05 | total | [CIF](cifs/Wang2023_SCIN_Table8_reconstructed.cif) | 精修参数重建 |
 | NA-PAIR-0020 | Na3ScYP3O12 | 294.04 | 3.45766e-06 | total | [CIF](cifs/Wang2023_SCY_Table9_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0021 | Na5AlS4 | 298.15 | 1.68e-7 | total | [CIF](cifs/Harm2020_Na5AlS4_CCDC1980422_raw.cif) | 原始作者SI |
+| NA-PAIR-0022 | Na4SiS4 | 298.15 | 1.64e-7 | one_resolved_material_arc | [CIF](cifs/Harm2020_Na4SiS4_CCDC1980423_superstructure_raw.cif) | 原始作者SI |
+| NA-PAIR-0023 | Na3SbS3 | 325 | 1e-9 | total | [CIF](cifs/Pompe2013_Na3SbS3_123K_Table2_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0024 | Na2CuP1.5As0.5O7 | 623.15 | 2.28e-5 | total | [CIF](cifs/Alqarni2020_Na2CuP1p5As0p5O7_298K_Tables2-3_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0025 | Na19Si13P25 | 298.15 | 2.9000e-6 | total | [CIF](cifs/Haffner2018_T3_Na19Si13P25_TableS1_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0026 | Na23Si28P45 | 298.15 | 3.9811e-8 | total | [CIF](cifs/Haffner2018_T3T4_Na23Si28P45_TableS3_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0027 | Na23Si37P57 | 298.15 | 3.7000e-6 | total | [CIF](cifs/Haffner2018_T4T4_Na23Si37P57_TableS4_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0028 | NaSi2P3 (LT) | 298.15 | 1.0000e-5 | total | [CIF](cifs/Haffner2018_LT_NaSi2P3_TableS5_reconstructed.cif) | 精修参数重建 |
+| NA-PAIR-0029 | NaSi2P3 (HT) | 298.15 | 4.0000e-4 | total | [CIF](cifs/Haffner2018_HT_NaSi2P3_TableS6_reconstructed.cif) | 精修参数重建 |
 
-## 本次新增配对的证据与边界
+## 2026-12-30 新增配对的证据与边界
+
+- Harm 2020 [DOI](https://doi.org/10.3389/fchem.2020.00090)，原始 [SI ZIP](https://pmc-oa-opendata.s3.amazonaws.com/PMC7040025.1/Data_Sheet_1.zip)，CC BY 4.0。Na5AlS4 (CCDC1980422) 和 Na4SiS4 三倍超结构 (CCDC1980423) 原始字节、CRLF 保留，SHA-256 核实；CIF 标298 K、SI 标295 K。电测是作者多试样平均而非同一物理件。Na9AlSiS8文件名与实际占据 Na8.37Si2S8 不符，未用于配对。
+- Pompe 2013 [DOI](https://doi.org/10.1002/zaac.201200511)：Table1/2 123 K 单晶立方 Na3SbS3；RT 粉末 XRD 验证电测前驱体相，325 K 总电导。不同温度与物理试样，不外推570 K。
+- Alqarni 2020 [DOI](https://doi.org/10.3390/pr8030305) CC BY 4.0：用 Tables2–3 298(2) K Rietveld 数据，与 Table4 距离一致；P/As 混合占据0.75/0.25。Table1 与 Table2 体积冲突，烧结温度550/610°C冲突，均明示；350°C 电测材料相/来源级，不能证明同件。
+- Haffner/Hatz 2018 [DOI](https://doi.org/10.1002/anie.201801405)，[作者学位论文原文及SI](https://edoc.ub.uni-muenchen.de/28998/1/Hatz_Anna-Katharina.pdf#page=105)：Table1、S1/S3/S4/S5/S6 重建 Na19Si13P25、Na23Si28P45、Na23Si37P57、LT/HT-NaSi2P3。I41/a 和 I41/acd 采用原点选择2，经全部 Wyckoff 多重度和占据统计校验。原始CIF号段1816420–1816425未逐份取得，不猜编号。T4T4、LT、HT 的部分占据Na位最短距离分别约1.742、1.234、1.181 Å；这是原文无序分裂占据模型，不能把所有Na位同时填满或当成一个物理有序结构。T3T3 混合导体（tᵢ=0.6507）不纳入纯Na配对。HT 最佳样品25°C总电导4e-4 S/cm，800°C是烧结条件，体相未分离。各单晶与EIS压片或组平均均不是同一物理件。
+
+## 2026-12-29 配对的证据与边界
 
 - Zhang 2016 Table1 [DOI](https://doi.org/10.1002/advs.201600089)：名义 Na3SbS4、精修 Na2.8SbS4，粉末衍射与冷压 EIS 片不证实同件；CC BY 4.0。
 - Takayanagi 2022 [DOI](https://doi.org/10.2109/jcersj2.22017)：Table1 x=0.3 的 Sb/W、S/O混合占据为作者约束模型，8c 对称要求 x=y=z，按原表精度一致处理，CC BY 4.0。

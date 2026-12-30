@@ -472,5 +472,566 @@
     "maximum_mixed_occupancy": null,
     "qc_scope": "CIF syntax and explicit symmetry expansion; coincident mixed species preserved; not proof of identical physical EIS specimen",
     "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Harm2020_Na5AlS4_CCDC1980422_raw.cif",
+    "sha256": "f92b9252c94dd9918470580c4f74680ea287c1ddfc274beae02580b981e630d7",
+    "size": 12711,
+    "volume_A3": 1827.563504830154,
+    "symops": 8,
+    "asym_rows": 10,
+    "expanded_positions": 80,
+    "expanded_element_sites": 80,
+    "cell_composition": {
+      "Na": 40,
+      "S": 32,
+      "Al": 8
+    },
+    "shortest_distinct_A": 2.23580044969022,
+    "shortest_pair": [
+      "Al1",
+      "S4"
+    ],
+    "qc_scope": "Author SI raw byte-preserved. Format and symmetry expansion; not same physical EIS specimen.",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Harm2020_Na4SiS4_CCDC1980423_superstructure_raw.cif",
+    "sha256": "f27bea3fc3180089b2135784604c6ce9818c8d25c8d85712a4e5f1ddfbaec614",
+    "size": 31831,
+    "volume_A3": 2483.1087820893786,
+    "symops": 4,
+    "asym_rows": 27,
+    "expanded_positions": 108,
+    "expanded_element_sites": 108,
+    "cell_composition": {
+      "S": 48,
+      "Na": 48,
+      "Si": 12
+    },
+    "shortest_distinct_A": 2.022836423630288,
+    "shortest_pair": [
+      "Si1",
+      "S10"
+    ],
+    "qc_scope": "Author SI raw byte-preserved. Format and symmetry expansion; not same physical EIS specimen.",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "file": "Pompe2013_Na3SbS3_123K_Table2_reconstructed.cif",
+    "sha256": "7081998a3d1a67c9d8c25c6d0a83be55dcad76aa9ab0e643147f818874fb4674",
+    "size": 1417,
+    "volume_A3": 645.420545288,
+    "symops": 12,
+    "asym_rows": 5,
+    "expanded_positions": 28,
+    "expanded_element_sites": 28,
+    "cell_composition": {
+      "Na": 12,
+      "Sb": 4,
+      "S": 12
+    },
+    "shortest_distinct_A": 2.4236755561632717,
+    "shortest_pair": [
+      "S",
+      "Sb"
+    ],
+    "qc_scope": "Factual Table 1/2 reconstructed, 123 K crystal; powder precursor cubic RT confirmed, not same EIS pellet or same temperature.",
+    "qc_tool": "gemmi 0.7.5"
+  },
+  {
+    "pair_id": "NA-PAIR-0024",
+    "file": "Alqarni2020_Na2CuP1p5As0p5O7_298K_Tables2-3_reconstructed.cif",
+    "sha256": "53312fba0cbec1480f37df6c271ab3670ef97482a0e51c83422cb1ea3e717d51",
+    "parser": "gemmi 0.7.5",
+    "space_group": "C 1 2/c 1",
+    "volume_A3": 629.9696620967366,
+    "asymmetric_rows": 8,
+    "expanded_label_sites": 56,
+    "unique_positions": 48,
+    "occupancy_weighted_composition": {
+      "Na": 8,
+      "Cu": 4,
+      "P": 6,
+      "As": 2,
+      "O": 28
+    },
+    "min_positive_distance_A": 1.5015305118908089,
+    "Cu_O_A": [
+      1.92430171982583,
+      1.9243017198258328,
+      1.9939436728294218,
+      1.9939436728294218
+    ],
+    "Na_O_A": [
+      2.3220943024854357,
+      2.3487373996561614,
+      2.3537452222810225,
+      2.398393027639737,
+      2.5773547839500037,
+      2.655802916971714
+    ],
+    "note": "Same-position P/As with complementary occupancies intentionally retained. Not a deposited CIF.",
+    "size": 1305,
+    "symops": 8,
+    "asym_rows": 8,
+    "expanded_positions": 48,
+    "expanded_element_sites": 56,
+    "cell_composition": {
+      "Na": 8,
+      "Cu": 4,
+      "P": 6,
+      "As": 2,
+      "O": 28
+    },
+    "shortest_distinct_A": 1.5015305118908089,
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Mixed P/As co-occupation retained; source/phase level only; not original, not same EIS specimen."
+  },
+  {
+    "filename": "Haffner2018_T3_Na19Si13P25_TableS1_reconstructed.cif",
+    "source_table": "S1",
+    "space_group": "P -1",
+    "cell": [
+      13.355,
+      15.3909,
+      15.4609,
+      118.054,
+      111.705,
+      93.054
+    ],
+    "volume_A3": 2503.6475926495154,
+    "asymmetric_sites": 58,
+    "expanded_sites": 114,
+    "weighted_formula": {
+      "Na": 38,
+      "Si": 26,
+      "P": 50
+    },
+    "min_distance_A": 2.175958638515248,
+    "min_pair": [
+      "P11",
+      "P16",
+      1,
+      1
+    ],
+    "short_examples": [],
+    "bytes": 3533,
+    "sha256": "805288f6e6fcf803a524f5fe499b300d4626777d54035e167261357c184f7320",
+    "readback_weighted_formula": {
+      "P": 50,
+      "Si": 26,
+      "Na": 38
+    },
+    "readback_expanded_sites": 114,
+    "file": "Haffner2018_T3_Na19Si13P25_TableS1_reconstructed.cif",
+    "size": 3533,
+    "symops": 2,
+    "asym_rows": 58,
+    "expanded_positions": 114,
+    "expanded_element_sites": 114,
+    "cell_composition": {
+      "Na": 38,
+      "Si": 26,
+      "P": 50
+    },
+    "shortest_distinct_A": 2.175958638515248,
+    "shortest_pair": [
+      "P11",
+      "P16"
+    ],
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Source table factual reconstruction, explicit space-group origin, partial Na retained; close partial sites are not an ordered fully occupied structure. Independent readback; not same EIS specimen."
+  },
+  {
+    "filename": "Haffner2018_T3T4_Na23Si28P45_TableS3_reconstructed.cif",
+    "source_table": "S3",
+    "space_group": "P 1 21/c 1",
+    "cell": [
+      19.163,
+      23.4038,
+      19.022,
+      90,
+      104.302,
+      90
+    ],
+    "volume_A3": 8266.716007541288,
+    "asymmetric_sites": 97,
+    "expanded_sites": 388,
+    "weighted_formula": {
+      "Na": 91.996,
+      "Si": 112,
+      "P": 180
+    },
+    "min_distance_A": 2.177509868959598,
+    "min_pair": [
+      "P27",
+      "Si8",
+      1,
+      1
+    ],
+    "short_examples": [],
+    "bytes": 5294,
+    "sha256": "510e1c2e2ac9f6f2fb75f5e8b0783d0613216b7519b17bf7854af20d53f941ac",
+    "readback_weighted_formula": {
+      "P": 180,
+      "Si": 112,
+      "Na": 91.99600000000002
+    },
+    "readback_expanded_sites": 388,
+    "file": "Haffner2018_T3T4_Na23Si28P45_TableS3_reconstructed.cif",
+    "size": 5294,
+    "symops": 4,
+    "asym_rows": 97,
+    "expanded_positions": 388,
+    "expanded_element_sites": 388,
+    "cell_composition": {
+      "Na": 91.996,
+      "Si": 112,
+      "P": 180
+    },
+    "shortest_distinct_A": 2.177509868959598,
+    "shortest_pair": [
+      "P27",
+      "Si8"
+    ],
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Source table factual reconstruction, explicit space-group origin, partial Na retained; close partial sites are not an ordered fully occupied structure. Independent readback; not same EIS specimen."
+  },
+  {
+    "filename": "Haffner2018_T4T4_Na23Si37P57_TableS4_reconstructed.cif",
+    "source_table": "S4",
+    "space_group": "C 1 2/c 1",
+    "cell": [
+      34.1017,
+      16.514,
+      19.5764,
+      90,
+      111.528,
+      90
+    ],
+    "volume_A3": 10255.4655498266,
+    "asymmetric_sites": 63,
+    "expanded_sites": 488,
+    "weighted_formula": {
+      "Na": 92.032,
+      "Si": 148,
+      "P": 228
+    },
+    "min_distance_A": 1.7423348641337608,
+    "min_pair": [
+      "Na11",
+      "Na11",
+      0.373,
+      0.373
+    ],
+    "short_examples": [
+      [
+        "Na11",
+        "Na11",
+        1.74233,
+        0.373,
+        0.373
+      ],
+      [
+        "Na11",
+        "Na11",
+        1.74233,
+        0.373,
+        0.373
+      ],
+      [
+        "Na11",
+        "Na11",
+        1.74233,
+        0.373,
+        0.373
+      ],
+      [
+        "Na11",
+        "Na11",
+        1.74233,
+        0.373,
+        0.373
+      ]
+    ],
+    "bytes": 3869,
+    "sha256": "d29376d5445379fc674449db4dc8f97a360fd50f2cfa959d0d0eb80523844ac0",
+    "readback_weighted_formula": {
+      "P": 228,
+      "Si": 148,
+      "Na": 92.03199999999998
+    },
+    "readback_expanded_sites": 488,
+    "file": "Haffner2018_T4T4_Na23Si37P57_TableS4_reconstructed.cif",
+    "size": 3869,
+    "symops": 8,
+    "asym_rows": 63,
+    "expanded_positions": 488,
+    "expanded_element_sites": 488,
+    "cell_composition": {
+      "Na": 92.032,
+      "Si": 148,
+      "P": 228
+    },
+    "shortest_distinct_A": 1.7423348641337608,
+    "shortest_pair": [
+      "Na11",
+      "Na11"
+    ],
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Source table factual reconstruction, explicit space-group origin, partial Na retained; close partial sites are not an ordered fully occupied structure. Independent readback; not same EIS specimen."
+  },
+  {
+    "filename": "Haffner2018_LT_NaSi2P3_TableS5_reconstructed.cif",
+    "source_table": "S5",
+    "space_group": "I 41/a:2",
+    "cell": [
+      19.5431,
+      19.5431,
+      34.5317,
+      90,
+      90,
+      90
+    ],
+    "volume_A3": 13188.787405961235,
+    "asymmetric_sites": 43,
+    "expanded_sites": 660,
+    "weighted_formula": {
+      "Na": 99.968,
+      "Si": 200,
+      "P": 300
+    },
+    "min_distance_A": 1.2340865787904827,
+    "min_pair": [
+      "Na2",
+      "Na3",
+      0.422,
+      0.272
+    ],
+    "short_examples": [
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na1",
+        "Na1",
+        1.66043,
+        0.242,
+        0.242
+      ],
+      [
+        "Na2",
+        "Na3",
+        1.23409,
+        0.422,
+        0.272
+      ],
+      [
+        "Na2",
+        "Na10",
+        1.2551,
+        0.422,
+        0.3
+      ]
+    ],
+    "bytes": 3149,
+    "sha256": "a4bcbd39b67a0b62c945f87630c2e4f620ec5c5391e89e0db264fc7b9891bc64",
+    "readback_weighted_formula": {
+      "P": 300,
+      "Si": 200,
+      "Na": 99.9679999999999
+    },
+    "readback_expanded_sites": 660,
+    "file": "Haffner2018_LT_NaSi2P3_TableS5_reconstructed.cif",
+    "size": 3149,
+    "symops": 16,
+    "asym_rows": 43,
+    "expanded_positions": 660,
+    "expanded_element_sites": 660,
+    "cell_composition": {
+      "Na": 99.968,
+      "Si": 200,
+      "P": 300
+    },
+    "shortest_distinct_A": 1.2340865787904827,
+    "shortest_pair": [
+      "Na2",
+      "Na3"
+    ],
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Source table factual reconstruction, explicit space-group origin, partial Na retained; close partial sites are not an ordered fully occupied structure. Independent readback; not same EIS specimen."
+  },
+  {
+    "filename": "Haffner2018_HT_NaSi2P3_TableS6_reconstructed.cif",
+    "source_table": "S6",
+    "space_group": "I 41/a c d:2",
+    "cell": [
+      20.8976,
+      20.8976,
+      40.081,
+      90,
+      90,
+      90
+    ],
+    "volume_A3": 17503.76091494656,
+    "asymmetric_sites": 29,
+    "expanded_sites": 864,
+    "weighted_formula": {
+      "Na": 127.968,
+      "Si": 256,
+      "P": 384
+    },
+    "min_distance_A": 1.18135540926772,
+    "min_pair": [
+      "Na1",
+      "Na4",
+      0.532,
+      0.456
+    ],
+    "short_examples": [
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ],
+      [
+        "Na1",
+        "Na4",
+        1.18136,
+        0.532,
+        0.456
+      ]
+    ],
+    "bytes": 2795,
+    "sha256": "7381917c5427880a4495ce1204dcc7ce85feeae642b66955a51c55dd51baf6bf",
+    "readback_weighted_formula": {
+      "P": 384,
+      "Si": 256,
+      "Na": 127.96800000000019
+    },
+    "readback_expanded_sites": 864,
+    "file": "Haffner2018_HT_NaSi2P3_TableS6_reconstructed.cif",
+    "size": 2795,
+    "symops": 32,
+    "asym_rows": 29,
+    "expanded_positions": 864,
+    "expanded_element_sites": 864,
+    "cell_composition": {
+      "Na": 127.968,
+      "Si": 256,
+      "P": 384
+    },
+    "shortest_distinct_A": 1.18135540926772,
+    "shortest_pair": [
+      "Na1",
+      "Na4"
+    ],
+    "qc_tool": "gemmi 0.7.5",
+    "qc_scope": "Source table factual reconstruction, explicit space-group origin, partial Na retained; close partial sites are not an ordered fully occupied structure. Independent readback; not same EIS specimen."
   }
 ]
